@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="Wedding Invitation - Galam Venkata Naga Raju & Medaboina Vasundhara | 26 August 2026" />
+  <meta name="theme-color" content="#6B1D1D" />
+  <title>శుభ వివాహం • Galam Venkata Naga Raju & Medaboina Vasundhara</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Noto+Sans+Telugu:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="particles" aria-hidden="true"></div>
+  
+  <!-- Opening Sequence -->
+  <div id="opening" class="opening">
+    <div class="opening-bg"></div>
+    
+    <div class="scene scene-1 active" data-scene="1">
+      <div class="diya-container">
+        <div class="diya">
+          <div class="diya-base"></div>
+          <div class="diya-flame">
+            <div class="flame-inner"></div>
+            <div class="flame-outer"></div>
+          </div>
+          <div class="diya-glow"></div>
+        </div>
+        <p class="opening-text fade-in">Lighting the sacred flame...</p>
+      </div>
+    </div>
+    
+    <div class="scene scene-2" data-scene="2">
+      <div class="mandapam">
+        <div class="mandapam-roof"></div>
+        <div class="mandapam-pillars">
+          <div class="pillar left"></div>
+          <div class="pillar right"></div>
+        </div>
+        <div class="agni-container">
+          <div class="agni">
+            <div class="agni-base"></div>
+            <div class="agni-flames">
+              <span class="f1"></span>
+              <span class="f2"></span>
+              <span class="f3"></span>
+              <span class="f4"></span>
+              <span class="f5"></span>
+            </div>
+            <div class="agni-glow"></div>
+          </div>
+        </div>
+      </div>
+      <p class="opening-text">Entering the sacred mandapam...</p>
+    </div>
+    
+    <div class="scene scene-3" data-scene="3">
+      <div class="ganesh-box">
+        <p class="telugu-script large">శ్రీ గణేశాయ నమః</p>
+        <p class="subtitle">A New Beginning...</p>
+      </div>
+    </div>
+    
+    <div class="scene scene-4" data-scene="4">
+      <div class="names-reveal">
+        <p class="groom-name">Galam Venkata Naga Raju</p>
+        <p class="ampersand">&</p>
+        <p class="bride-name">Medaboina Vasundhara</p>
+        <p class="telugu-script">శుభ వివాహం</p>
+        <button id="openInvitation" class="open-btn" aria-label="Open Invitation">
+          Open Invitation
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <button id="musicToggle" class="music-btn" aria-label="Toggle music" title="Music">
+    <span class="icon-music">🎵</span>
+    <span class="music-label">Music</span>
+  </button>
+  
+  <!-- Main Book Experience -->
+  <div id="bookExperience" class="book-experience hidden">
+    <div class="book-container">
+      <div class="book" id="book">
+        
+        <!-- Page 0: Welcome -->
+        <div class="page" data-page="0">
+          <div class="page-inner">
+            <div class="ornament top"></div>
+            <p class="telugu-script gold">శుభ వివాహ ఆహ్వానం</p>
+            <h1 class="page-title">Wedding Invitation</h1>
+            <div class="names-block">
+              <p class="name">Galam Venkata Naga Raju</p>
+              <p class="amp">&</p>
+              <p class="name">Medaboina Vasundhara</p>
+            </div>
+            <div class="floral-divider"></div>
+            <p class="hint">Tap / Swipe to turn the page</p>
+            <div class="ornament bottom"></div>
+          </div>
+        </div>
+        
+        <!-- Photo Pages -->
+        <div class="page photo-page" data-page="1">
+          <div class="page-inner photo-inner">
+            <div class="photo-frame">
+              <img src="couple-01.jpg" alt="Couple walking together on the beach" loading="lazy" />
+              <div class="light-sweep"></div>
+            </div>
+            <p class="photo-quote">"Some journeys become beautiful when two hearts choose to walk together."</p>
+            <span class="page-num">01 / 06</span>
+          </div>
+        </div>
+        
+        <div class="page photo-page" data-page="2">
+          <div class="page-inner photo-inner">
+            <div class="photo-frame">
+              <img src="couple-02.jpg" alt="Groom standing at the beach" loading="lazy" />
+              <div class="light-sweep"></div>
+            </div>
+            <p class="photo-quote">"Every beautiful story begins with a moment worth remembering."</p>
+            <span class="page-num">02 / 06</span>
+          </div>
+        </div>
+        
+        <div class="page photo-page" data-page="3">
+          <div class="page-inner photo-inner">
+            <div class="photo-frame">
+              <img src="couple-03.jpg" alt="Proposal moment near the sea" loading="lazy" />
+              <div class="light-sweep"></div>
+            </div>
+            <p class="photo-quote">"And suddenly, forever began to feel like the perfect destination."</p>
+            <span class="page-num">03 / 06</span>
+          </div>
+        </div>
+        
+        <div class="page photo-page" data-page="4">
+          <div class="page-inner photo-inner">
+            <div class="photo-frame">
+              <img src="couple-04.jpg" alt="Couple standing together by the ocean" loading="lazy" />
+              <div class="light-sweep"></div>
+            </div>
+            <p class="photo-quote">"Two hearts, one promise, and a lifetime waiting to unfold."</p>
+            <span class="page-num">04 / 06</span>
+          </div>
+        </div>
+        
+        <div class="page photo-page" data-page="5">
+          <div class="page-inner photo-inner">
+            <div class="photo-frame">
+              <img src="couple-05.jpg" alt="Couple holding hands walking on the beach" loading="lazy" />
+              <div class="light-sweep"></div>
+            </div>
+            <p class="photo-quote">"Wherever life takes us, may we always find our way back to each other."</p>
+            <span class="page-num">05 / 06</span>
+          </div>
+        </div>
+        
+        <div class="page photo-page" data-page="6">
+          <div class="page-inner photo-inner">
+            <div class="photo-frame">
+              <img src="couple-06.jpg" alt="Couple walking through the waves" loading="lazy" />
+              <div class="light-sweep"></div>
+            </div>
+            <p class="photo-quote">"A new chapter begins today, written together with love, trust and countless memories."</p>
+            <span class="page-num">06 / 06</span>
+          </div>
+        </div>
+        
+        <!-- Wedding Details -->
+        <div class="page" data-page="7">
+          <div class="page-inner details-page">
+            <div class="ornament top"></div>
+            <p class="telugu-script gold">శుభ ముహూర్తం</p>
+            <h2 class="date-display">26 • 08 • 2026</h2>
+            <p class="time-display">10:16 PM</p>
+            <div class="divider-gold"></div>
+            <div class="dinner-block">
+              <span class="dinner-icon">🍽️</span>
+              <div>
+                <p class="dinner-label">Dinner</p>
+                <p class="dinner-time">7:00 PM</p>
+              </div>
+            </div>
+            <div class="ornament bottom"></div>
+          </div>
+        </div>
+        
+        <!-- Mandapam / Agni -->
+        <div class="page" data-page="8">
+          <div class="page-inner mandapam-page">
+            <p class="telugu-script gold small">పవిత్ర మండపం</p>
+            <h2>The Sacred Mandapam</h2>
+            <div class="mini-mandapam">
+              <div class="mini-roof"></div>
+              <div class="mini-pillars">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="mini-agni">
+                <div class="mini-flames">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <p class="mandapam-text">Where two souls unite in the presence of Agni, the sacred fire that witnesses every vow.</p>
+          </div>
+        </div>
+        
+        <!-- Family -->
+        <div class="page" data-page="9">
+          <div class="page-inner family-page">
+            <div class="ornament top"></div>
+            <h2 class="section-title">Our Families</h2>
+            
+            <div class="family-block groom-family">
+              <p class="family-label">Groom's Family</p>
+              <ul>
+                <li>Galam Rama Swami</li>
+                <li>Galam Anjamma</li>
+                <li>Galam Venkata Naga Raju</li>
+              </ul>
+            </div>
+            
+            <div class="family-divider"></div>
+            
+            <div class="family-block bride-family">
+              <p class="family-label">Bride's Family</p>
+              <ul>
+                <li>Medaboina Anjaneyulu</li>
+                <li>Medaboina Yellamma</li>
+                <li>Medaboina Vasundhara</li>
+              </ul>
+            </div>
+            <div class="ornament bottom"></div>
+          </div>
+        </div>
+        
+        <!-- Venue -->
+        <div class="page" data-page="10">
+          <div class="page-inner venue-page">
+            <div class="ornament top"></div>
+            <p class="venue-icon">📍</p>
+            <h2>Venue</h2>
+            <div class="venue-card">
+              <p class="venue-name">Dr. B.V. Rao Kalyana Mandapam</p>
+              <p class="venue-address">Enikepadu, Vijayawada</p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Dr.+B.V.+Rao+Kalyana+Mandapam+Enikepadu+Vijayawada" 
+               target="_blank" rel="noopener noreferrer" 
+               class="directions-btn" aria-label="Get directions to venue">
+              Get Directions
+            </a>
+            <div class="ornament bottom"></div>
+          </div>
+        </div>
+        
+        <!-- Final Invitation -->
+        <div class="page final-page" data-page="11">
+          <div class="page-inner final-inner">
+            <p class="blessing-line">With the blessings of our families</p>
+            
+            <div class="final-names">
+              <p>Galam Venkata Naga Raju</p>
+              <p class="amp">&</p>
+              <p>Medaboina Vasundhara</p>
+            </div>
+            
+            <p class="invite-text">We warmly invite you to celebrate our wedding with us.</p>
+            
+            <div class="inviting-block">
+              <p class="inviting-label">Inviting</p>
+              <p class="inviting-names">Galam Durga Rao</p>
+              <p class="inviting-names">Galam Sunitha</p>
+            </div>
+            
+            <p class="personal-message">Daiwik Sri Sai and Dhatri Sri ma Mavayya pelli ki randi rararandi.......</p>
+            
+            <div class="final-blessing">
+              <p class="telugu-script gold">శుభం భూయాత్</p>
+              <p class="thank-you">Thank you for being part of our celebration.</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    
+    <div class="nav-controls">
+      <button id="prevBtn" class="nav-btn" aria-label="Previous page">← Previous</button>
+      <div class="page-indicator">
+        <span id="currentPage">1</span> / <span id="totalPages">12</span>
+      </div>
+      <button id="nextBtn" class="nav-btn" aria-label="Next page">Next →</button>
+    </div>
+  </div>
+  
+  <audio id="bgMusic" loop preload="none">
+    <source src="wedding-music.mp3" type="audio/mpeg" />
+  </audio>
+  
+  <script src="script.js"></script>
+</body>
+</html>
